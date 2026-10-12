@@ -17,7 +17,7 @@
         "--transport",
         "http"
       ],
-      "enabled": false
+      "enabled": true
     },
     "firefox-devtools": {
       "type": "local",
