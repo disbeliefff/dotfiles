@@ -33,7 +33,7 @@
   };
 
   networking = {
-    computerName = "Sergey’s MacBook Air";
+    computerName = "disbelieff-pc";
     localHostName = hostname;
   };
 
