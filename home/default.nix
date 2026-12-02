@@ -29,6 +29,7 @@
       coreutils
       duf
       fluxcd
+      gh
       glab
       go
       inetutils
