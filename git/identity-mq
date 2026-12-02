@@ -1,3 +1,0 @@
-[user]
-	name = {{command_output '~/dotfiles/scripts/git-identity mq name'}}
-	email = {{command_output '~/dotfiles/scripts/git-identity mq email'}}

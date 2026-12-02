@@ -2,10 +2,6 @@ theme = Rose Pine
 font-family = JetBrainsMono Nerd Font Mono
 font-size = 14
 
-keybind = ctrl+t=new_tab
-keybind = ctrl+shift+l=new_split:right
-keybind = ctrl+w=close_surface
-
 copy-on-select = true
 shell-integration = fish
 shell-integration-features = sudo, title, ssh-env
