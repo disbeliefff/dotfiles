@@ -27,7 +27,7 @@
     }:
     let
       username = "disbeliefff";
-      hostname = "Sergeys-MacBook-Air";
+      hostname = "disbelieff-pc";
     in
     {
       darwinConfigurations.${hostname} = nix-darwin.lib.darwinSystem {
