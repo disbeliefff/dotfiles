@@ -2,19 +2,11 @@
   self,
   pkgs,
   username,
-  hostname,
   ...
 }:
 
 {
-  imports = [
-    ./macos.nix
-  ];
-
-  nixpkgs = {
-    hostPlatform = "aarch64-darwin";
-    config.allowUnfree = true;
-  };
+  nixpkgs.config.allowUnfree = true;
 
   nix = {
     package = pkgs.lix;
@@ -32,22 +24,13 @@
 
   system = {
     primaryUser = username;
-    stateVersion = 6;
     configurationRevision = self.rev or self.dirtyRev or null;
-  };
-
-  networking = {
-    computerName = "disbelieff-pc";
-    localHostName = hostname;
   };
 
   programs.fish.enable = true;
   environment.shells = [ pkgs.fish ];
 
-  users.users.${username} = {
-    home = "/Users/${username}";
-    shell = pkgs.fish;
-  };
+  users.users.${username}.shell = pkgs.fish;
 
   security.pam.services.sudo_local.touchIdAuth = true;
 

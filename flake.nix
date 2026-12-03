@@ -33,8 +33,7 @@
       darwinConfigurations.${hostname} = nix-darwin.lib.darwinSystem {
         specialArgs = { inherit inputs self username hostname; };
         modules = [
-          ./hosts/disbelieff-pc
-          ./hosts/disbelieff-pc/homebrew.nix
+          ./hosts/disbelieff-pc.nix
           nix-homebrew.darwinModules.nix-homebrew
           home-manager.darwinModules.home-manager
           {
