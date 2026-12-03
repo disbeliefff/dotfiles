@@ -1,0 +1,32 @@
+{ pkgs, ... }:
+
+{
+  home.packages = with pkgs; [
+    btop
+    coreutils
+    duf
+    jq
+    ripgrep
+    tree
+    util-linux
+    yq
+    gh
+    glab
+    go
+    nil
+    nixfmt
+    rustup
+    ansible
+    clusterctl
+    fluxcd
+    kubectl
+    kubie
+    kubernetes-helm
+    opentofu
+    python3Packages.python-openstackclient
+    terragrunt
+    inetutils
+    iproute2mac
+    netcat
+  ];
+}

@@ -12,8 +12,9 @@
     enable = true;
 
     onActivation = {
-      autoUpdate = true;
-      cleanup = "zap";
+      autoUpdate = false;
+      upgrade = false;
+      cleanup = "none";
     };
 
     taps = [

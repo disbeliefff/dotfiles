@@ -5,6 +5,7 @@
     enable = true;
     package = null;
     mutableUserSettings = false;
+    extensions = [ "nix" ];
 
     userSettings = {
       cli_default_open_behavior = "existing_window";
