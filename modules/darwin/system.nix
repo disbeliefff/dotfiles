@@ -10,6 +10,19 @@
 
   nix = {
     package = pkgs.lix;
+    gc = {
+      automatic = true;
+      interval = [
+        {
+          Weekday = 7;
+          Hour = 3;
+          Minute = 15;
+        }
+      ];
+      # Keep recent rollback generations; never remove the active generation.
+      options = "--delete-older-than 30d";
+    };
+
     settings = {
       experimental-features = [
         "nix-command"

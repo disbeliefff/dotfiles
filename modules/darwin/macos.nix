@@ -16,6 +16,7 @@
       persistent-apps = [
         "/Applications/Firefox.app"
         "/Applications/Ghostty.app"
+        "/Applications/cmux.app"
         "/Applications/Zed.app"
         "/Applications/Bitwarden.app"
         "/Applications/Telegram.app"

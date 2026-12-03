@@ -7,8 +7,11 @@
   imports = [
     ./packages.nix
     ./fish.nix
+    ./kubie.nix
     ./ghostty.nix
     ./zed.nix
+    ./omp.nix
+    ./secrets.nix
   ];
 
   home = {

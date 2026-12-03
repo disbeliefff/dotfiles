@@ -15,6 +15,16 @@
     };
 
     nix-homebrew.url = "github:zhaofengli/nix-homebrew";
+
+    omp = {
+      url = "github:can1357/oh-my-pi";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    sops-nix = {
+      url = "github:Mic92/sops-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -24,6 +34,7 @@
       nixpkgs,
       home-manager,
       nix-homebrew,
+      ...
     }:
     let
       username = "disbeliefff";

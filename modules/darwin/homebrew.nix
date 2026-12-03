@@ -17,16 +17,9 @@
       cleanup = "none";
     };
 
-    taps = [
-      "can1357/tap"
-    ];
-
-    brews = [
-      "can1357/tap/omp"
-    ];
-
     casks = [
       "bitwarden"
+      "cmux"
       "firefox"
       "gcloud-cli"
       "ghostty"
@@ -34,7 +27,7 @@
       "orbstack"
       "rectangle"
       "spotify"
-      "steam"
+      # "steam"
       "tailscale-app"
       "telegram"
       "winbox"
