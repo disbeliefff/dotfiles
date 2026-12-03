@@ -13,7 +13,7 @@
     gh
     glab
     go
-    nil
+    nixd
     nixfmt
     rustup
     ansible
