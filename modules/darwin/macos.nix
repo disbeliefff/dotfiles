@@ -7,7 +7,7 @@
       "com.apple.swipescrolldirection" = false;
     };
 
-    # Avoid competing with AeroSpace's window management.
+    # Rectangle handles snapping instead of macOS.
     WindowManager = {
       GloballyEnabled = false;
       EnableTilingByEdgeDrag = false;
@@ -21,8 +21,6 @@
       tilesize = 43;
       largesize = 16;
       wvous-br-corner = 14; # Quick Note
-      mru-spaces = false;
-      expose-group-apps = true;
       persistent-apps = [
         "/Applications/Firefox.app"
         "/Applications/Ghostty.app"
