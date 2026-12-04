@@ -60,4 +60,8 @@ in
     run mkdir -p "$HOME/.omp/agent"
     run install -m 600 ${modelsFile} "$HOME/.omp/agent/models.yml"
   '';
+
+  home.activation.ompCmuxHooks = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+    run /Applications/cmux.app/Contents/Resources/bin/cmux hooks setup omp --yes
+  '';
 }
