@@ -6,6 +6,7 @@
 {
   imports = [
     ./packages.nix
+    ./aerospace.nix
     ./fish.nix
     ./kubie.nix
     ./ghostty.nix

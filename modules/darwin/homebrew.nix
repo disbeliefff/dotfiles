@@ -25,7 +25,6 @@
       "ghostty"
       "openlogi"
       "orbstack"
-      "rectangle"
       "spotify"
       # "steam"
       "tailscale-app"
