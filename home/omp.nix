@@ -8,8 +8,10 @@
 
 let
   modelsFile = (pkgs.formats.yaml { }).generate "omp-models.yml" {
-    providers.google.apiKey =
-      "!${pkgs.coreutils}/bin/cat ${lib.escapeShellArg config.sops.secrets.gemini-api-key.path}";
+    providers = {
+      google.apiKey = "!${pkgs.coreutils}/bin/cat ${lib.escapeShellArg config.sops.secrets.gemini-api-key.path}";
+      opencode-go.apiKey = "!${pkgs.coreutils}/bin/cat ${lib.escapeShellArg config.sops.secrets.opencode-api-key.path}";
+    };
   };
 in
 
@@ -23,7 +25,7 @@ in
     settings = {
       modelRoles = {
         smol = "openai-codex/gpt-6.1-sol";
-        default = "openai-codex/gpt-6.1-sol:high";
+        default = "opencode-go/deepseek-v4.1-flash:high";
         slow = "google/gemini-4-hydrogen";
       };
       cycleOrder = [
