@@ -64,6 +64,7 @@ in
   '';
 
   home.activation.ompCmuxHooks = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+    export PATH=${lib.makeBinPath [ config.programs.omp.package ]}:$PATH
     run /Applications/cmux.app/Contents/Resources/bin/cmux hooks setup omp --yes
   '';
 }
