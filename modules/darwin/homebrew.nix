@@ -22,6 +22,7 @@
       "docker"
       "docker-buildx"
       "docker-compose"
+      "docker-credential-helper"
     ];
 
     casks = [

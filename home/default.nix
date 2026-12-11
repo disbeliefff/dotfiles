@@ -1,5 +1,6 @@
 {
   username,
+  config,
   ...
 }:
 
@@ -26,6 +27,15 @@
       "$HOME/.cargo/bin"
       "$HOME/go/bin"
     ];
+
+    # Homebrew's docker CLI does not search /opt/homebrew/lib/docker/cli-plugins;
+    # link the buildx/compose plugins into the per-user plugin dir.
+    file = {
+      ".docker/cli-plugins/docker-buildx".source =
+        config.lib.file.mkOutOfStoreSymlink "/opt/homebrew/lib/docker/cli-plugins/docker-buildx";
+      ".docker/cli-plugins/docker-compose".source =
+        config.lib.file.mkOutOfStoreSymlink "/opt/homebrew/lib/docker/cli-plugins/docker-compose";
+    };
   };
 
   programs.home-manager.enable = true;
