@@ -37,11 +37,6 @@
         src = pkgs.fishPlugins.tide.src;
       }
     ];
-
-    interactiveShellInit = ''
-      # OrbStack command-line tools and shell integration
-      source ~/.orbstack/shell/init2.fish 2>/dev/null || :
-    '';
   };
 
   xdg.configFile = {

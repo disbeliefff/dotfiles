@@ -17,6 +17,13 @@
       cleanup = "none";
     };
 
+    brews = [
+      "colima"
+      "docker"
+      "docker-buildx"
+      "docker-compose"
+    ];
+
     casks = [
       "bitwarden"
       "cmux"
@@ -24,7 +31,6 @@
       "gcloud-cli"
       "ghostty"
       "openlogi"
-      "orbstack"
       "rectangle"
       "spotify"
       # "steam"
