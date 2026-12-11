@@ -12,6 +12,7 @@
     ./ghostty.nix
     ./zed.nix
     ./omp.nix
+    ./rectangle.nix
     ./secrets.nix
   ];
 
