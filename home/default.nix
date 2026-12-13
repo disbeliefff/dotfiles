@@ -15,6 +15,7 @@
     ./omp.nix
     ./rectangle.nix
     ./secrets.nix
+    ./zen.nix
   ];
 
   home = {
