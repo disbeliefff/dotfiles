@@ -38,6 +38,7 @@
       "tailscale-app"
       "telegram"
       "winbox"
+      "zen"
       "zed"
     ];
   };
