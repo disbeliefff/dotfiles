@@ -22,7 +22,7 @@
       largesize = 16;
       wvous-br-corner = 14; # Quick Note
       persistent-apps = [
-        "/Applications/Firefox.app"
+        "/Applications/Zen.app"
         "/Applications/Ghostty.app"
         "/Applications/cmux.app"
         "/Applications/Zed.app"
