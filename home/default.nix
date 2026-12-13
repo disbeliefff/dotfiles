@@ -16,6 +16,7 @@
     ./omp.nix
     ./rectangle.nix
     ./secrets.nix
+    ./ssh.nix
     ./zen.nix
   ];
 
