@@ -18,6 +18,7 @@
       knsh = "kubectl node-shell";
       kk = "kubectl kustomize";
       kcnpg = "kubectl cnpg";
+      kvs = "kubectl view-secret";
       d = "docker";
       dps = "docker ps";
       f = "flux";

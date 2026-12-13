@@ -20,6 +20,7 @@
     clusterctl
     fluxcd
     kubectl
+    kubectl-view-secret
     kubie
     kubernetes-helm
     opentofu
