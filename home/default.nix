@@ -9,6 +9,7 @@
     ./packages.nix
     ./aerospace.nix
     ./fish.nix
+    ./git.nix
     ./kubie.nix
     ./ghostty.nix
     ./zed.nix
