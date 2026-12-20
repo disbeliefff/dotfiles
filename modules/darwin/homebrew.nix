@@ -27,7 +27,7 @@
 
     casks = [
       "bitwarden"
-      "cmux"
+      # "cmux"
       "firefox"
       "gcloud-cli"
       "ghostty"
