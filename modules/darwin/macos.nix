@@ -23,12 +23,11 @@
       wvous-br-corner = 14; # Quick Note
       persistent-apps = [
         "/Applications/Zen.app"
-        "/Applications/Ghostty.app"
-        "/Applications/cmux.app"
         "/Applications/Zed.app"
         "/Applications/Bitwarden.app"
         "/Applications/Telegram.app"
         "/Applications/Spotify.app"
+        "/Applications/Rex.app"
       ];
     };
 
