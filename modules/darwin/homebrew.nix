@@ -40,6 +40,7 @@
       "winbox"
       "zen"
       "zed"
+      "rex-app"
     ];
   };
 }
