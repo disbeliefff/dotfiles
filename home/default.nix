@@ -12,6 +12,7 @@
     ./git.nix
     ./kubie.nix
     ./ghostty.nix
+    ./rex.nix
     ./zed.nix
     ./omp.nix
     ./rectangle.nix
