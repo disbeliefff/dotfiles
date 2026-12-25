@@ -42,5 +42,9 @@
       "zed"
       "rex-app"
     ];
+
+    masApps = {
+      Xcode = 497799835;
+    };
   };
 }
