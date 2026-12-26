@@ -24,7 +24,6 @@
       f = "flux";
       fga = "flux get all -A";
       z = "zed";
-      g = "gcloud";
       tg = "terragrunt";
       tgp = "terragrunt plan";
       tga = "terragrunt apply";
@@ -44,6 +43,7 @@
     "fish/functions/csql.fish".source = ../dotfiles/fish/functions/csql.fish;
     "fish/functions/gs.fish".source = ../dotfiles/fish/functions/gs.fish;
     "fish/functions/gsc.fish".source = ../dotfiles/fish/functions/gsc.fish;
+    "fish/functions/lsblk.fish".source = ../dotfiles/fish/functions/lsblk.fish;
     "fish/functions/sup.fish".source = ../dotfiles/fish/functions/sup.fish;
   };
 }
